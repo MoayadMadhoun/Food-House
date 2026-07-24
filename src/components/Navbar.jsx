@@ -1,5 +1,6 @@
 import { useState } from "react";
 import { useTheme } from "../context/ThemeContext.jsx";
+import logoIcon from "../assets/logo_icon.png"; 
 
 function SunIcon(props) {
   return (
@@ -71,7 +72,7 @@ export default function Navbar() {
     <header className="mx-auto w-full max-w-6xl px-4 pt-6">
       <nav className="flex items-center justify-between">
         <div className="flex items-center gap-0">
-          <img  className="inline-block h-10 w-10" src="src\assets\logo_icon.png" alt="" />
+          <img  className="inline-block h-10 w-10" src={logoIcon} alt="" />
           <span className="text-sm font-semibold tracking-wide">Foodhouse</span>
         </div>
 
